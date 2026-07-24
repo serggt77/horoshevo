@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Вело-команда Хорошево</title>
     
-    <!-- ПОДКЛЮЧАЕМ МАНИФЕСТ ДЛЯ PWA -->
+    <!-- PWA: Манифест -->
     <link rel="manifest" href="/manifest.json">
     
     <style>
@@ -206,7 +206,6 @@
     <h2 class="section-title">Действующие спортсмены</h2>
     
     <div class="team-container">
-        
         <a href="salamatov_d.html" class="player-card">
             <img src="Salamatov_Dmitrii.jpg" alt="Саламатов Дмитрий">
             <h3>Саламатов Дмитрий</h3>
@@ -236,13 +235,12 @@
             <h3>Ахметзянов Азамат</h3>
             <p class="role">Универсал</p>
         </a>
-        
     </div>
     
-    <!-- РЕГИСТРАЦИЯ SERVICE WORKER ДЛЯ PWA -->
+    <!-- РЕГИСТРАЦИЯ SERVICE WORKER -->
     <script>
         if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('/sw.js')
+            navigator.serviceWorker.register('/sw.js', { scope: '/' })
                 .then(registration => {
                     console.log('✅ ServiceWorker успешно зарегистрирован');
                 })
