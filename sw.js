@@ -1,21 +1,21 @@
 const CACHE_NAME = 'velo-team-v4';
 const urlsToCache = [
-    '/',
-    '/index.html',
-    '/kontakti.html',
-    '/salamatov_d.html',
-    '/sazonov.html',
-    '/nashko.html',
-    '/salamatov_a.html',
-    '/azamat.html',
-    '/logo.webp',
-    '/scott.jpg',
-    '/garmin.webp',
-    '/Salamatov_Dmitrii.jpg',
-    '/Sazonov_Sergey.jpg',
-    '/Nashko.jpg',
-    '/Salamatov.jpg',
-    '/azamat.jpg'
+    '/horoshevo/',
+    '/horoshevo/index.html',
+    '/horoshevo/kontakti.html',
+    '/horoshevo/salamatov_d.html',
+    '/horoshevo/sazonov.html',
+    '/horoshevo/nashko.html',
+    '/horoshevo/salamatov_a.html',
+    '/horoshevo/azamat.html',
+    '/horoshevo/logo.webp',
+    '/horoshevo/scott.jpg',
+    '/horoshevo/garmin.webp',
+    '/horoshevo/Salamatov_Dmitrii.jpg',
+    '/horoshevo/Sazonov_Sergey.jpg',
+    '/horoshevo/Nashko.jpg',
+    '/horoshevo/Salamatov.jpg',
+    '/horoshevo/azamat.jpg'
 ];
 
 self.addEventListener('install', event => {
