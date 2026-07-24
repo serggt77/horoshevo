@@ -230,6 +230,7 @@
 </head>
 <body>
     <div class="navbar">
+        <!-- ИСПРАВЛЕНО: 1MySait.html → index.html -->
         <a href="index.html">Главная</a>
         <a href="kontakti.html">Контакты</a>
         <a href="partnerom.php">Стать партнёром</a>
@@ -292,6 +293,7 @@
             ?>
         </div>
         
+        <!-- ИСПРАВЛЕНО: 1MySait.html → index.html -->
         <a href="index.html" class="back-btn">← Назад на главную</a>
     </div>
 </body>
