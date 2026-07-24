@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Вело-команда Хорошево</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #87CEEB;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .navbar {
+            background: rgba(255, 255, 255, 0.25);
+            padding: 12px 20px;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            flex-wrap: wrap;
+        }
+        
+        .navbar a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 8px 20px;
+            border-radius: 10px;
+            transition: background 0.3s, transform 0.3s;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+        
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+        
+        .navbar .socials {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        
+        .navbar .socials a {
+            font-size: 16px;
+            padding: 5px 12px;
+        }
+        
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 15px;
+            border-bottom: 1px solid #ecf0f1;
+            font-size: 18px;
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-item .icon {
+            font-size: 28px;
+        }
+        
+        .contact-item a {
+            color: #2c3e50;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-item a:hover {
+            color: #87CEEB;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            background: #87CEEB;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            margin-top: 20px;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .back-btn:hover {
+            background: #5ba3c9;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="1MySait.html">Главная</a>
+        <a href="kontakti.html">Контакты</a>
+        <a href="partnerom.php">Стать партнёром</a>
+        <div class="socials">
+            <a href="https://t.me/velo_horoshevo" target="_blank">📱 Telegram</a>
+            <a href="https://vk.com/velo_horoshevo" target="_blank">📘 ВК</a>
+            <a href="https://instagram.com/velo_horoshevo" target="_blank">📸 Instagram</a>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h1>📞 Контакты</h1>
+        <p class="subtitle">Свяжитесь с нами любым удобным способом</p>
+        
+        <div class="contact-item">
+            <span class="icon">📱</span>
+            <a href="tel:+79001234567">+7 (900) 123-45-67</a>
+        </div>
+        
+        <div class="contact-item">
+            <span class="icon">✉️</span>
+            <a href="mailto:velo@horoshevo.ru">velo@horoshevo.ru</a>
+        </div>
+        
+        <div class="contact-item">
+            <span class="icon">📘</span>
+            <a href="https://vk.com/velo_horoshevo" target="_blank">ВКонтакте</a>
+        </div>
+        
+        <div class="contact-item">
+            <span class="icon">📸</span>
+            <a href="https://instagram.com/velo_horoshevo" target="_blank">Instagram</a>
+        </div>
+        
+        <div class="contact-item">
+            <span class="icon">📱</span>
+            <a href="https://t.me/velo_horoshevo" target="_blank">Telegram</a>
+        </div>
+        
+        <a href="1MySait.html" class="back-btn">← Назад на главную</a>
+    </div>
+</body>
+</html>
