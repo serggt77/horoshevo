@@ -1,4 +1,4 @@
-const CACHE_NAME = 'velo-team-v3';  // ← МЕНЯЕМ ЦИФРУ (было v1/v2 → стало v3)
+const CACHE_NAME = 'velo-team-v3';
 const urlsToCache = [
     '/',
     '/index.html',
@@ -8,7 +8,7 @@ const urlsToCache = [
     '/nashko.html',
     '/salamatov_a.html',
     '/azamat.html',
-    '/logo.webp',          // ← ДОБАВЛЯЕМ КАРТИНКИ
+    '/logo.webp',
     '/scott.jpg',
     '/garmin.webp',
     '/Salamatov_Dmitrii.jpg',
@@ -17,3 +17,28 @@ const urlsToCache = [
     '/Salamatov.jpg',
     '/azamat.jpg'
 ];
+
+self.addEventListener('install', event => {
+    event.waitUntil(
+        caches.open(CACHE_NAME)
+            .then(cache => {
+                console.log('Кэш открыт');
+                return cache.addAll(urlsToCache);
+            })
+            .catch(error => {
+                console.error('Ошибка кэширования:', error);
+            })
+    );
+});
+
+self.addEventListener('fetch', event => {
+    event.respondWith(
+        caches.match(event.request)
+            .then(response => {
+                if (response) {
+                    return response;
+                }
+                return fetch(event.request);
+            })
+    );
+});
