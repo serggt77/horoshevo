@@ -3,6 +3,7 @@
   "short_name": "ВелоХорошево",
   "description": "Сайт нашей вело-команды",
   "start_url": "/index.html",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#87CEEB",
   "theme_color": "#87CEEB",
